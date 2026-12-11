@@ -1,4 +1,4 @@
-# Dashboard Uronefrologi · SATUSEHAT (Revisi PRD)
+# Dashboard PGK Uronefrologi · SATUSEHAT (Revisi PRD)
 
 Dashboard interaktif Registry Uronefrologi (data simulasi), satu file `index.html` tanpa dependensi.
 
